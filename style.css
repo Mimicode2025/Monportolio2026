@@ -397,7 +397,7 @@ h2 {
 .skill-card.reveal:nth-child(4), 
 .project-card.reveal:nth-child(4) { transition-delay: 0.3s; }
 
-/*style de la section langues*/
+/* Style pour la liste des langues sans bordures */
 .languages-list {
     list-style: none;
     padding: 0;
@@ -405,24 +405,20 @@ h2 {
 
 .languages-list li {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 1.2rem; /* Espace entre chaque langue */
-    border: none !important; /* Supprime les lignes */
+    align-items: center; /* Aligne l'icône, le texte et le niveau sur la même ligne */
+    margin-bottom: 0.8rem; /* Espace vertical entre les langues */
+    border: none !important; /* Supprime définitivement les lignes de séparation */
 }
 
 .lang-name {
     display: flex;
     align-items: center;
-    gap: 10px; /* Rapproche le nom de la langue de l'icône violette */
+    gap: 8px; /* Espace entre l'éclair violet et le nom de la langue */
 }
 
-/* On réutilise ton style de badge violet pour le niveau */
+/* Style du niveau collé au nom */
 .level {
-    color: var(--color-primary);
-    font-size: 0.9rem;
-    font-weight: bold;
-    background: rgba(147, 51, 234, 0.15); /* Fond violet transparent comme sur l'image */
-    padding: 6px 12px;
-    border-radius: 6px;
+    color: var(--color-text); /* Couleur normale pour ressembler à l'image 2 */
+    margin-left: 5px; /* Petit espace après les ":" */
+    font-weight: normal; 
 }
